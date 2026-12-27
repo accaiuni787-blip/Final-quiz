@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Design History Exam</title>
+<meta name="claude:search" content="A bilingual English and Arabic quiz on French and English interior design and furniture styles. Choose a section, answer multiple-choice questions, see explanations and get a score.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e8ece6;--card:#fbfcfa;--ink:#17332b;--brass:#96701c;--ok:#23714a;--no:#a23b35;--line:#b9c4bb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#10201b;--card:#182d26;--ink:#e7eee9;--brass:#d7b05a;--ok:#73cf9d;--no:#f0938b;--line:#3b554b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#10201b;--card:#182d26;--ink:#e7eee9;--brass:#d7b05a;--ok:#73cf9d;--no:#f0938b;--line:#3b554b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Cairo,sans-serif}
+main{max-width:640px;margin:auto;padding:28px 18px}
+h1{font:600 clamp(2rem,8vw,3.2rem)/1.1 Fraunces,serif;margin:0 0 6px}
+p{margin:6px 0}
+[dir=rtl]{text-align:right}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 16px;width:100%;margin-top:10px;cursor:pointer;text-align:left}
+button:hover:enabled{border-color:var(--brass)}
+button:focus-visible{outline:3px solid var(--brass)}
+button:disabled{cursor:default}
+button span{display:block;text-align:right}
+.ok{border:2px solid var(--ok)}
+.no{border:2px solid var(--no)}
+.bar{display:flex;gap:1px;margin:14px 0}
+.bar i{flex:1;height:22px;background:var(--line)}
+.bar .g{background:var(--ok)}
+.bar .b{background:var(--no)}
+.bar .c{background:var(--brass)}
+.note{border-top:3px solid var(--brass);margin-top:16px;padding-top:8px}
+body{background:var(--bg) linear-gradient(90deg,transparent 50%,rgba(150,112,28,.07) 50%) 0 0/48px 100%;min-height:100vh}
+header{background:#163d31;color:#f4efe2;text-align:center;padding:64px 22px 28px;margin-bottom:24px;border-radius:999px 999px 8px 8px/170px 170px 8px 8px;border:2px solid #d7b05a;outline:1px solid #d7b05a;outline-offset:6px}
+header [dir=rtl]{text-align:center}
+header h1{color:#ebcb7c;font-size:clamp(2rem,9vw,3.2rem);margin-bottom:14px}
+h2{font:600 1.35rem/1.4 Fraunces,serif;margin:18px 0 4px}
+h2+p{font-size:1.15rem;font-weight:600;color:var(--brass);margin-bottom:16px}
+button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:66px;border-radius:10px;border-inline-start:6px solid var(--brass);transition:transform .15s,background-color .15s}
+button span{flex:1}
+button:hover:enabled{transform:translateY(-2px);background:color-mix(in srgb,var(--brass) 12%,var(--card))}
+button.ok{border:2px solid var(--ok);border-inline-start-width:8px;background:color-mix(in srgb,var(--ok) 16%,var(--card))}
+button.no{border:2px solid var(--no);border-inline-start-width:8px;background:color-mix(in srgb,var(--no) 16%,var(--card))}
+.note{background:var(--card);border-radius:10px;padding:12px 16px}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+body{min-height:100vh;background:repeating-linear-gradient(90deg,transparent 0 70px,color-mix(in srgb,var(--line) 30%,transparent) 70px 72px) var(--bg)}
+main{margin:28px auto;width:calc(100% - 24px);background:var(--card);border:1px solid var(--brass);outline:4px double var(--brass);outline-offset:5px;border-radius:14px;padding:28px 22px;box-shadow:0 18px 40px #0002}
+main.home{max-width:500px;border-radius:250px 250px 14px 14px;padding-top:100px;text-align:center}
+main.home [dir=rtl]{text-align:center}
+h1,h2{font-family:Fraunces,Cairo,serif}
+h2{font-size:1.35rem;line-height:1.4;margin:18px 0 0}
+h2+p{font-size:1.15rem;font-weight:600;color:var(--brass)}
+button{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;border-radius:10px;padding:14px 18px;transition:border-color .15s,background .15s}
+button span{margin-left:auto}
+button:hover:enabled{background:color-mix(in srgb,var(--brass) 14%,var(--card))}
+.home button{background:#1d4236;color:#f4f1e4;border:2px solid #c9a44c;margin-top:14px;font-weight:600}
+.home button:hover:enabled{background:#2a5a4a}
+.ok{background:color-mix(in srgb,var(--ok) 18%,var(--card))}
+.no{background:color-mix(in srgb,var(--no) 18%,var(--card))}
+.note{background:var(--bg);border-radius:0 0 10px 10px;padding:10px 14px}
+main.end>h1{width:190px;height:230px;margin:0 auto 14px;display:grid;place-content:center;border:6px double var(--brass);border-radius:50%;font-size:2.4rem}
+/* modern */
+:root{--bg:#f3f4f7;--card:#fff;--ink:#14161c;--brass:#3b4cf0;--line:#dfe2ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--card:#191c23;--ink:#eef0f5;--brass:#8c98ff;--line:#2c313c}}
+:root[data-theme=dark]{--bg:#0f1115;--card:#191c23;--ink:#eef0f5;--brass:#8c98ff;--line:#2c313c}
+body{background:var(--bg)}
+main,main.home{max-width:620px;border:0;outline:0;border-radius:24px;padding:32px 24px;text-align:left;box-shadow:0 8px 32px #00000014}
+main.home [dir=rtl]{text-align:right}
+h1,h2{font-family:Cairo,system-ui,sans-serif;letter-spacing:-.01em}
+h1{font-weight:600}
+button{border:1.5px solid var(--line);border-radius:14px}
+button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.home button{background:var(--card);color:var(--ink);border:1.5px solid var(--line);padding:20px}
+.home button:first-of-type{background:#3b4cf0;border-color:#3b4cf0;color:#fff}
+.home button:hover:enabled{background:color-mix(in srgb,var(--brass) 12%,var(--card));color:var(--ink);border-color:var(--brass)}
+.ok{border-color:var(--ok)}
+.no{border-color:var(--no)}
+.bar{gap:0;height:8px;border-radius:8px;overflow:hidden}
+.bar i{height:8px}
+.note{border:0;border-radius:14px}
+main.end>h1{height:190px;border:12px solid var(--brass)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+// [question EN, question AR, correct, wrong, wrong, wrong, explanation AR] ; options are "EN|AR"
+const F=[
+["Which decoration dominated French Renaissance furniture?","ما الزخرفة السائدة في أثاث النهضة الفرنسية؟","Carving|الحفر","Painting|الرسم","Lacquer|اللاكيه","Porcelain plaques|لوحات البورسلين","اعتمد الأثاث الفرنسي على الحفر أكثر من الرسم والتطعيم."],
+["Which seat emerged during the Louis XIII period?","ما قطعة الجلوس التي ظهرت في عصر لويس ١٣؟","Chaise longue|الشيزلونج","Curule chair|كرسي كيورول","Cabriolet chair|كرسي كابريوليه","Gondola bergère|برجير جندول","ظهر الشيزلونج في هذه الفترة."],
+["What stretcher do most Louis XIV chairs have?","ما شكل الدعامة في معظم كراسي لويس ١٤؟","X-shaped|على شكل X","S-shaped|على شكل S","Y-shaped|على شكل Y","No stretcher|بدون دعامة","أغلبها على شكل X، والمبكرة على شكل H."],
+["Who was Regent during the Régence?","من كان الوصي على العرش في فترة الريجنس؟","Philippe d'Orléans|فيليب دورليان","Napoleon|نابليون","A.-C. Boulle|أندريه شارل بول","Louis XVI|لويس ١٦","كان لويس ١٥ في الخامسة من عمره."],
+["Which aesthetic is linked to Louis XV?","ما الاتجاه المرتبط بطراز لويس ١٥؟","Rococo|الروكوكو","Neoclassicism|الكلاسيكية الجديدة","Gothic revival|الإحياء القوطي","Early Renaissance|النهضة المبكرة","يتميز بالأصداف وعدم التماثل والمنحنيات."],
+["What are typical Louis XVI legs like?","ما شكل أرجل أثاث لويس ١٦؟","Straight, tapered, fluted|مستقيمة مسلوبة مخددة","Curved cabriole|منحنية كابريول","Massive bulbous|ضخمة منتفخة","Short spiral|قصيرة حلزونية","تشبه الأعمدة الكلاسيكية."],
+["Why were bronze mounts rare in the Directoire style?","لماذا ندرت الحليات البرونزية في الديركتوار؟","Economy and few artisans|الاقتصاد ونقص الحرفيين","A royal ban on metal|حظر ملكي للمعادن","A return to Rococo|العودة للروكوكو","A taste for lacquer|تفضيل اللاكيه","بسبب القيود الاقتصادية ونقص المهرة."],
+["What characterizes Empire furniture?","ما الذي يميز أثاث الطراز الإمبراطوري؟","Dark mahogany and gilt bronze|ماهوجني داكن وبرونز مذهب","Pale oak and porcelain|بلوط فاتح وبورسلين","Painted pine and cane|صنوبر ملون وخيزران","Natural elm and ivory|دردار طبيعي وعاج","تباين الخشب الداكن المصقول مع البرونز المذهب."],
+["What is a “Somno”?","ما هو الـ Somno؟","Cylindrical bedside table|كومودينو أسطواني","Pedestal desk|مكتب بقواعد","Boat bed|سرير على شكل قارب","Perfume burner|مبخرة","طاولة أسطوانية بجوار السرير."],
+["Which are the three Neoclassical styles?","ما طرز الكلاسيكية الجديدة الثلاثة؟","Louis XVI, Directoire, Empire|لويس ١٦، ديركتوار، إمبراطوري","Louis XIV, Régence, Louis XV|لويس ١٤، ريجنس، لويس ١٥","Louis XIII, Louis XIV, Empire|لويس ١٣، لويس ١٤، إمبراطوري","Régence, Louis XV, Directoire|ريجنس، لويس ١٥، ديركتوار","هذا ما ورد في المحاضرة."]];
+const E=[
+["Which leg was common in Elizabethan furniture?","ما شكل الأرجل الشائع في الطراز الإليزابيثي؟","Bulbous turned|مخروطة منتفخة","Slender cabriole|كابريول رفيعة","Square tapered|مربعة مسلوبة","Saber|سيفية","انتفاخات على شكل بصلة أو كرة."],
+["“Jacobus” is the Latin form of which name?","Jacobus هي الصيغة اللاتينية لأي اسم؟","James|جيمس","Charles|تشارلز","George|جورج","William|ويليام","سُمي الطراز الجاكوبي نسبة إلى جيمس."],
+["What was the main wood of William and Mary?","ما الخشب الرئيسي في طراز ويليام وماري؟","Walnut|الجوز","Oak|البلوط","Mahogany|الماهوجني","Pine|الصنوبر","حل الجوز محل البلوط."],
+["Which feature marks Queen Anne furniture?","ما السمة المميزة لأثاث الملكة آن؟","Cabriole legs|أرجل كابريول","Bulbous legs|أرجل منتفخة","Fluted legs|أرجل مخددة","Folding X supports|دعامات X قابلة للطي","غالباً تنتهي بمخلب وكرة أو شكل حافر."],
+["When did Chippendale first publish his Director?","متى نشر تشيبنديل كتالوجه لأول مرة؟","1754|١٧٥٤","1718|١٧١٨","1786|١٧٨٦","1803|١٨٠٣","نُشر عام ١٧٥٤ ثم توسّع في طبعات لاحقة."],
+["Which is a Chinese influence on Chippendale?","أيها تأثير صيني على تشيبنديل؟","Lattice and pagoda forms|شبكيات وأشكال الباجودا","Pointed arches|عقود مدببة","Rockwork frames|إطارات صخرية","Roman urns|أوانٍ رومانية","خطوط مستقيمة وشبكيات وقمم الباجودا."],
+["Which excavations influenced Robert Adam?","ما الحفريات التي أثرت على روبرت آدم؟","Pompeii|بومبي","Troy|طروادة","Babylon|بابل","Petra|البتراء","كشفت عن أشكال يونانية ورومانية أصيلة."],
+["Who published Hepplewhite's Guide?","من نشر دليل هيبلوايت؟","His widow|أرملته","Robert Adam|روبرت آدم","Chippendale|تشيبنديل","His son|ابنه","نشرته أرملته بعد وفاته عام ١٧٨٦."],
+["Which feathers appear on Hepplewhite chairs?","ما الريش المحفور على كراسي هيبلوايت؟","Prince of Wales|أمير ويلز","Peacock|الطاووس","Eagle|النسر","Swan|البجع","ريش أمير ويلز على ظهور الكراسي."],
+["What was Sheraton's style nicknamed?","ما لقب طراز شيراتون؟","English Louis XVI|لويس ١٦ الإنجليزي","English Louis XV|لويس ١٥ الإنجليزي","English Empire|الإمبراطوري الإنجليزي","English Rococo|الروكوكو الإنجليزي","لتشابه الخطوط المستقيمة والرقة."]];
+// which-style: [clue EN, clue AR, style index]; true/false: [EN, AR, 1 or 0]
+const FN=['French Renaissance|النهضة الفرنسية','Louis XIII|لويس ١٣','Louis XIV|لويس ١٤','Régence|الريجنس','Louis XV|لويس ١٥','Louis XVI|لويس ١٦','Directoire|الديركتوار','Empire|الإمبراطوري'];
+const EN=['Elizabethan|الإليزابيثي','Jacobean|الجاكوبي','William and Mary|ويليام وماري','Queen Anne|الملكة آن','Chippendale|تشيبنديل','Adam|آدم','Hepplewhite|هيبلوايت','Sheraton|شيراتون'];
+const FS=[
+['developed through contact with Italy during the Italian Wars?','تطور من الاحتكاك بإيطاليا أثناء الحروب الإيطالية؟',0],
+['includes the Château de Chambord?','يضم قصر شامبور؟',0],
+['blended medieval French traditions with Italian art?','مزج تقاليد العصور الوسطى بالفن الإيطالي؟',0],
+['blended Renaissance traditions with emerging Baroque?','مزج تقاليد النهضة ببدايات الباروك؟',1],
+['used rosary (en chapelet) turned legs?','استخدم أرجلاً مخروطة على شكل المسبحة؟',1],
+['often stuffed its seats with straw?','كان يحشو المقاعد بالقش غالباً؟',1],
+['is the peak of French Baroque?','يمثل ذروة الباروك الفرنسي؟',2],
+['is linked to André-Charles Boulle?','يرتبط بأندريه شارل بول؟',2],
+['includes the Salon de Vénus at Versailles?','يضم صالون فينوس بفرساي؟',2],
+['was a transition between Louis XIV and Louis XV?','كان انتقالاً بين لويس ١٤ ولويس ١٥؟',3],
+['introduced the monkey motif (singerie)?','أدخل زخرفة القرود؟',3],
+['is linked to Charles Cressent?','يرتبط بشارل كريسان؟',3],
+['suited the king’s taste for small intimate apartments?','ناسب ميل الملك للأجنحة الصغيرة الحميمة؟',4],
+['is linked to Juste-Aurèle Meissonnier?','يرتبط بميسونييه؟',4],
+['used playing cards and teacups in marquetry?','استخدم أوراق اللعب وفناجين الشاي في التطعيم؟',4],
+['was patronized by Marie Antoinette?','رعته ماري أنطوانيت؟',5],
+['added Wedgwood cameo reliefs?','أضاف ميداليات ويدجوود؟',5],
+['featured simple understated vitrines?','تميز بفترينات عرض بسيطة؟',5],
+['followed the French Revolution with restrained design?','أعقب الثورة الفرنسية بتصميم متحفظ؟',6],
+['had horned chair backs (à cornes)?','تميز بظهور كراسٍ ذات قرون؟',6],
+['expressed Napoleon’s imperial ambitions?','عبّر عن طموحات نابليون الإمبراطورية؟',7],
+['used Napoleon’s monograms?','استخدم الحروف الأولى لنابليون؟',7],
+['includes the Bureau ministre desk?','يضم مكتب الوزير ذا القواعد؟',7],
+['is linked to Percier and Fontaine?','يرتبط ببرسييه وفونتين؟',7],
+['produced the lit en bateau (boat bed)?','أنتج السرير على شكل قارب؟',7]];
+const FT=[
+['Italian furniture decoration relied more on painting and inlay than French did.','اعتمد الأثاث الإيطالي على الرسم والتطعيم أكثر من الفرنسي.',1],
+['The Coffre is a carved wooden chest.','الكوفر صندوق خشبي محفور.',1],
+['A Tabouret is a stool with a high back.','التابوريه مقعد بظهر عالٍ.',0],
+['Louis XIII dining tables could be extended.','طاولات طعام لويس ١٣ كانت قابلة للتمديد.',1],
+['Louis XIV design favored asymmetry.','فضّل طراز لويس ١٤ عدم التماثل.',0],
+['The Martin brothers mastered lacquer.','برع الإخوة مارتان في اللاكيه.',1],
+['Ebony use increased during the Régence.','زاد استخدام الأبنوس في الريجنس.',0],
+['The console table was important in the Régence.','كانت الكونسول قطعة مهمة في الريجنس.',1],
+['Ormolu is gilded bronze alloy.','الأورمولو سبيكة برونز مذهبة.',1],
+['Louis XV furniture was larger than Louis XIV furniture.','أثاث لويس ١٥ أكبر من أثاث لويس ١٤.',0],
+['Louis XVI returned to classical order.','عاد طراز لويس ١٦ إلى النظام الكلاسيكي.',1],
+['The demi-lune table is semi-circular.','طاولة ديمي لون نصف دائرية.',1],
+['Directoire furniture used heavy gilding everywhere.','استخدم الديركتوار التذهيب الكثيف في كل شيء.',0],
+['The curule chair appears in the Directoire style.','ظهر كرسي كيورول في الديركتوار.',1],
+['Empire furniture was small and delicate.','كان الأثاث الإمبراطوري صغيراً ورقيقاً.',0]];
+const ES=[
+['includes the High Great Chamber at Hardwick Hall?','من أمثلته القاعة الكبرى في هاردويك هول؟',0],
+['replaced straw mattresses with feather ones?','استبدل مراتب القش بمراتب الريش؟',0],
+['used heavy, onion-shaped bulbous legs with a limited level of comfort?','استخدم أرجلاً بصلية ضخمة مع راحة محدودة؟',0],
+['covered the Commonwealth period?','شمل فترة الكومنولث؟',1],
+['includes Hatfield House as an example?','من أمثلته هاتفيلد هاوس؟',1],
+['gradually lightened the Elizabethan forms?','خفّف تدريجياً الأشكال الإليزابيثية؟',1],
+['followed the Glorious Revolution of 1688?','أعقب الثورة المجيدة ١٦٨٨؟',2],
+['used inverted-cup turned legs?','استخدم أرجلاً على شكل كأس مقلوب؟',2],
+['united English and Dutch traditions under a Dutch-born king?','وحّد التقاليد الإنجليزية والهولندية تحت ملك هولندي؟',2],
+['used violin-shaped central splats?','استخدم لوحاً أوسط على شكل كمان؟',3],
+['gradually abandoned stretchers on cabriole-leg chairs?','تخلى تدريجياً عن الدعامات في كراسي الكابريول؟',3],
+['marked the early introduction of mahogany?','شهد البدايات المبكرة للماهوجني؟',3],
+['published The Gentleman and Cabinet-Maker’s Director?','نشر دليل «المدير» للنبلاء وصناع الأثاث؟',4],
+['combined Gothic, Chinese and Rococo influences in furniture?','جمع التأثيرات القوطية والصينية والروكوكو؟',4],
+['treated furniture as part of architecture, led by two brothers?','اعتبر الأثاث جزءاً من العمارة بقيادة أخوين؟',5],
+['was inspired by the Pompeii excavations?','استلهم حفريات بومبي؟',5],
+['designed console tables executed by Chippendale?','صمم كونسولات نفذها تشيبنديل؟',5],
+['is famous for shield and interlocking-heart chair backs?','اشتهر بظهور الدرع والقلوب المتشابكة؟',6],
+['had a guide published by the designer’s widow?','نشرت أرملة المصمم دليله؟',6],
+['carved Prince of Wales feathers on chairs?','حفر ريش أمير ويلز على الكراسي؟',6],
+['published The Cabinet Dictionary in 1803?','نشر قاموس صناعة الأثاث ١٨٠٣؟',7],
+['used lyre splats in chair backs?','استخدم ألواح القيثارة في ظهور الكراسي؟',7],
+['hid secret compartments in furniture?','أخفى أدراجاً سرية في الأثاث؟',7],
+['was nicknamed the English Louis XVI?','لُقّب بلويس ١٦ الإنجليزي؟',7],
+['left an encyclopedia unfinished in 1806?','ترك موسوعة غير مكتملة عام ١٨٠٦؟',7]];
+const ET=[
+['Oak was the most used Elizabethan wood.','البلوط أكثر خشب استُخدم في الإليزابيثي.',1],
+['The Tudor rose is an Elizabethan motif.','وردة تيودور من زخارف الإليزابيثي.',1],
+['Jacobean upholstery became less common over time.','قلّ التنجيد مع الوقت في الجاكوبي.',0],
+['Extendable tables appeared in the Jacobean style.','ظهرت الطاولات القابلة للتمديد في الجاكوبي.',1],
+['Lacquer came through trade with China and Japan.','جاء اللاكيه عبر التجارة مع الصين واليابان.',1],
+['William and Mary chairs had low backs.','كراسي ويليام وماري منخفضة الظهر.',0],
+['Huguenot artisans contributed to Queen Anne furniture.','ساهم الحرفيون الهوغونوت في أثاث الملكة آن.',1],
+['Queen Anne furniture used heavy carving everywhere.','استخدم طراز الملكة آن الحفر الكثيف في كل مكان.',0],
+['Chippendale’s pediments include pagoda shapes.','من قمم تشيبنديل شكل الباجودا.',1],
+['Robert Adam was trained in architecture.','تلقى روبرت آدم تدريباً معمارياً.',1],
+['Adam legs were often fluted.','كانت أرجل أثاث آدم مخددة غالباً.',1],
+['Hepplewhite furniture was massive.','كان أثاث هيبلوايت ضخماً.',0],
+['Satinwood was used for Hepplewhite inlay.','استُخدم خشب الساتان في تطعيم هيبلوايت.',1],
+['Sheraton relied mainly on curved structural lines.','اعتمد شيراتون أساساً على الخطوط الإنشائية المنحنية.',0],
+['Thomas Sheraton worked with Hepplewhite.','عمل شيراتون مع هيبلوايت.',1]];
+for(const [L,S,T,N] of [[F,FS,FT,FN],[E,ES,ET,EN]]){
+S.forEach(([a,b,k])=>L.push(['Which style '+a,'أي طراز '+b,N[k],...mix(N.filter((_,n)=>n!==k)).slice(0,3),'']));
+T.forEach(([a,b,t])=>L.push(['True or false: '+a,'صح أم خطأ: '+b,...(t?['True|صح','False|خطأ']:['False|خطأ','True|صح']),null,null,'']));
+}
+const app=document.getElementById('app');
+let qs,i,res;
+function mix(a){return a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+const bi=(en,ar,t='p')=>`<${t}>${en}</${t}><p dir="rtl" lang="ar">${ar}</p>`;
+function btn(html,fn){const b=document.createElement('button');b.innerHTML=html;b.onclick=fn;app.append(b);return b}
+const label=(en,ar)=>`${en}<span dir="rtl" lang="ar">${ar}</span>`;
+function home(){app.className='home';
+app.innerHTML='<header>'+bi('Design history exam','امتحان تاريخ التصميم الداخلي الأوروبي','h1')+bi('Lectures 1 to 8. Pick a section to start.','المحاضرات من ١ إلى ٨. اختر القسم لتبدأ.')+'</header>';
+btn(label('Full exam, 100 questions','الامتحان الكامل، ١٠٠ سؤال'),()=>start(F.concat(E)));
+btn(label('French styles, 50 questions','الطرز الفرنسية، ٥٠ سؤال'),()=>start(F));
+btn(label('English styles, 50 questions','الطرز الإنجليزية، ٥٠ سؤال'),()=>start(E));
+}
+function start(list){qs=mix(list);i=0;res=[];ask()}
+function ask(){app.className='';
+const q=qs[i];
+app.innerHTML=`<p>Question ${i+1} of ${qs.length}</p><div class="bar">${qs.map((_,n)=>`<i class="${n<i?(res[n]?'g':'b'):n==i?'c':''}"></i>`).join('')}</div>`+bi(q[0],q[1],'h2');
+let right;
+const all=mix(q.slice(2,6).filter(Boolean)).map(o=>{
+const b=btn(label(...o.split('|')),()=>{
+const good=o===q[2];res[i]=good;
+all.forEach(x=>x.disabled=true);
+right.className='ok';right.prepend('✓ ');
+if(!good){b.className='no';b.prepend('✗ ')}
+app.querySelectorAll('.bar i')[i].className=good?'g':'b';
+const d=document.createElement('div');d.className='note';d.setAttribute('role','status');
+d.innerHTML=bi(good?'Correct':'Not correct',(good?'إجابة صحيحة. ':'إجابة خاطئة. ')+q[6]);app.append(d);
+btn(i+1<qs.length?label('Next question','السؤال التالي'):label('Show my score','اعرض النتيجة'),()=>{i++;i<qs.length?ask():end();scrollTo(0,0)}).focus();
+});
+if(o===q[2])right=b;
+return b;
+});
+}
+function end(){app.className='end';
+const s=res.filter(Boolean).length,wrong=qs.filter((_,n)=>!res[n]);
+app.innerHTML=`<header><h1>${s} / ${qs.length}</h1>`+bi(`You scored ${Math.round(s/qs.length*100)}%.`,'نتيجتك النهائية')+'</header>'+wrong.map(q=>`<div class="note">${bi(q[0],q[1])}${bi('Answer: '+q[2].split('|')[0],q[2].split('|')[1])}</div>`).join('');
+if(wrong.length)btn(label('Retry my mistakes','أعد أسئلتي الخاطئة'),()=>start(wrong));
+btn(label('Back to start','العودة للبداية'),home);
+}
+home();
+</script>
+</body>
+</html>
